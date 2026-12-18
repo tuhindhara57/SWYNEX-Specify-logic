@@ -1,0 +1,4 @@
+T01 inputs(reset,enable,a,b)=('0', '1', '1', '1') -> OK, Y=1 [PASS]
+T02 inputs(reset,enable,a,b)=('0', '1', '1', '') -> ERROR, missing value for input_b [PASS]
+T03 inputs(reset,enable,a,b)=('0', '1', '2', '1') -> ERROR, input_a='2' is not 0 or 1 [PASS]
+T04 inputs(reset,enable,a,b)=('1', '1', '1', '1') -> OK, Y=0 [PASS]

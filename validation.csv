@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (practice case T08: reset=0,enable=1,a=1,b=1)","OK, Y=1","OK, Y=1",PASS,"output/validation-log.txt line for T01; inputs=('0', '1', '1', '1')"
+T02,Missing or empty input (synthetic: input_b empty),"ERROR, missing value flagged, no default","ERROR, missing value for input_b",PASS,"output/validation-log.txt line for T02; inputs=('0', '1', '1', '')"
+T03,"Constraint violation (synthetic: input_a=2, not binary)","ERROR, non-binary value rejected","ERROR, input_a='2' is not 0 or 1",PASS,"output/validation-log.txt line for T03; inputs=('0', '1', '2', '1')"
+T04,"Reset priority (practice case T16: reset=1, all others 1)","OK, Y=0","OK, Y=0",PASS,"output/validation-log.txt line for T04; inputs=('1', '1', '1', '1')"
